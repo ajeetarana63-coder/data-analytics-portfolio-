@@ -1,12 +1,43 @@
 # Project 01: Supermarket Sales Analysis
 
-## Objective
-To analyse supermarket sales and understand business performance.
+## Project Overview
+This project focuses on analyzing supermarket sales data to understand business performance, customer purchasing behavior, and sales trends.
 
-## Tools
-- Excel
+## Objective
+- Analyze overall supermarket sales.
+- Identify top-performing product categories.
+- Understand customer purchasing patterns.
+- Compare sales performance across branches.
+- Generate meaningful business insights.
+
+## Tools & Technologies
+- Microsoft Excel
 - SQL
 - Power BI
 
+## Dataset
+The dataset contains supermarket transaction details, including:
+- Invoice ID
+- Branch
+- City
+- Customer Type
+- Gender
+- Product Line
+- Unit Price
+- Quantity
+- Total Sales
+- Date
+- Payment Method
+- Customer Rating
+
 ## Analysis
 Coming Soon!
+
+## Key Insights
+Coming Soon!
+
+## Dashboard
+Coming Soon!
+
+## Conclusion
+This project aims to transform supermarket sales data into meaningful insights that can support better business decisions.
